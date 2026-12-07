@@ -1,4 +1,3 @@
-Method,Seconds
-Graph-Based,0.025
-K-Means,0.081
-Mean Shift,0.2964
+Method,Average Seconds
+Baseline Hybrid,0.07676543484994909
+Optimized Final,0.05692840765004803

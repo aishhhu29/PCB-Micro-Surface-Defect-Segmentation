@@ -1,0 +1,11 @@
+Sample,Detected Regions,Affected Pixels,Estimated ROI %,Experimental Severity
+1,3,1151,7.025,Moderate
+2,0,0,0.0,No Region Detected
+3,3,2123,12.958,Moderate
+4,2,695,4.242,Mild
+5,1,2585,15.778,Severe
+6,3,3710,22.644,Severe
+7,0,0,0.0,No Region Detected
+8,3,2899,17.694,Severe
+9,2,797,4.865,Mild
+10,3,4550,27.771,Severe
