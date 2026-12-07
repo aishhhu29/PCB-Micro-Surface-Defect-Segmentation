@@ -1,0 +1,11 @@
+Image,Affected Pixels,Affected ROI %,Severity
+1,705,4.303,Mild
+2,0,0.0,No Region Detected
+3,5278,32.214,Severe
+4,3258,19.885,Severe
+5,3519,21.478,Severe
+6,6879,41.986,Severe
+7,0,0.0,No Region Detected
+8,6171,37.665,Severe
+9,0,0.0,No Region Detected
+10,9317,56.866,Severe
